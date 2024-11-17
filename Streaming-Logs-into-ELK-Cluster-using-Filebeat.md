@@ -1,0 +1,1 @@
+This page includes information on how to install Filebeat and stream logs useful for correlating WiFiMon performance measurements with additional information.
