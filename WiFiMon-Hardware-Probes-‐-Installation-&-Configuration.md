@@ -250,7 +250,7 @@ def stream_data(data):
     try:
         session = requests.Session()
         session.verify = False
-        session.post(url='[https://INSERT_WAS_FQDN:443/wifimon/probes/'](https://insert_was_fqdn/wifimon/probes/'), data=data, headers=headers, timeout=30)
+        session.post(url='https://INSERT_WAS_FQDN:443/wifimon/probes/', data=data, headers=headers, timeout=30)
     except:
         pass
  
@@ -589,7 +589,7 @@ def stream_data(json_data):
     try:
         session = requests.Session()
         session.verify = False
-        session.post(url = '[https://INSERT_WAS_FQDN_OR_IP:443/wifimon/twamp/'](https://insert_was_fqdn_or_ip/wifimon/twamp/'), data = json_data, headers = headers, timeout = 30)
+        session.post(url = 'https://INSERT_WAS_FQDN_OR_IP:443/wifimon/twamp/', data = json_data, headers = headers, timeout = 30)
     except:
         pass
     return None
