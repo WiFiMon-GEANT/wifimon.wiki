@@ -1,0 +1,1 @@
+This guide provides information on how to install and configure WiFiMon Hardware Probes (WHPs). The details included in this page pertain to the version 2.2.0 of WiFiMon.
