@@ -1,0 +1,1 @@
+This page includes details on how to install and configure the WiFiMon Analysis Server (WAS).
