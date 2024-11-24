@@ -29,7 +29,7 @@ WiFiMon Agent operates over HTTPS, i.e. measurements are streamed over HTTPS.
 The WiFiMon GUI provides a graphical representation of the measurement results and various analyses as described above.
 
 ## WAS Installation and Configuration Guide
-WiFiMon can be installed using an Ansible Playbook that is available from here along with details on how to configure WiFiMon parameters. The following section provides information on how to set configuration parameters in templates/secure-processor.properties.j2 and templates/ui.properties.j2
+WiFiMon can be installed using an Ansible Playbook that is available from [here](https://github.com/WiFiMon-GEANT/wifimon-ansible) along with details on how to configure WiFiMon parameters. The following section provides information on how to set configuration parameters in templates/secure-processor.properties.j2 and templates/ui.properties.j2
 
 Be aware to use the following values in the variables configuration file of Ansible Playbook: (1) ELK stack version 8.8, (2) PostgreSQL version 15 and (3) WiFiMon agent version 2.2.0. The WiFiMon deb package is available from [here](https://s3.grena.ge/wifimon-agent/wifimon-agent-2.2.0.deb).
 
