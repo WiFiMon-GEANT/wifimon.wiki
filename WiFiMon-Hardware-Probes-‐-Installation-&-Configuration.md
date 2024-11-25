@@ -1,4 +1,4 @@
-This guide provides information on how to install and configure WiFiMon Hardware Probes (WHPs). The details included in this page pertain to the version 2.2.0 of WiFiMon.
+This guide provides information on how to install and configure WiFiMon Hardware Probes (WHPs). The details included in this page pertain to the version 2.3.0 of WiFiMon.
 
 ## Introduction
 
@@ -638,6 +638,9 @@ sudo apt install -y salt-minion
 Edits: In file /etc/salt/minion specify the IP/FQDN of the Salt master at the line "master:". In file /etc/salt/minion_id specify the description of the WHP. This description is "x" as included in WiFiMon testtools (see WTS installation guide)
 
 Note: This setup requires you to name WHP testpages with names matching the WHP description, e.g. for "wifimon-5", testpages should be named nettestwifimon-5.html, boomerangwifimon-5.html and speedworkerwifimon5.html
+
+## WHP Versioning
+In the root directory of WHPs, create the file "version.txt" and insert the version of WHP. The current version of WHP is v8. This will then be visible from the probe state UI in the WiFiMon UI.
 
 ## Security Issues
 We suggest that you take additional efforts to safeguard the security of your probes:
